@@ -36,8 +36,6 @@ To register a new user, send a `POST` request to `/register` with the following 
 **Expected Response:**
 - **Status Code**: 200 OK
 - **Body**: Confirmation message indicating successful registration.
-
-**Expected Response**:
 ```json
 {
   "message": "User registered successfully"
@@ -60,8 +58,6 @@ To log in, send a `POST` request to `/login` with the following body:
 **Expected Response:**
 - **Status Code**: 200 OK
 - **Body**: Confirmation message with a session cookie.
-
-**Expected Response**:
 ```json
 {
   "message": "Logged in successfully"
