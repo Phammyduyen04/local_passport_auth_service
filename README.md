@@ -42,9 +42,8 @@ To register a new user, send a `POST` request to `/register` with the following 
 {
   "message": "User registered successfully"
 }
-![alt text](image.png)
 ```
-
+![alt text](image.png)
 ---
 
 ### 2. **Login (POST /login)**
@@ -67,8 +66,8 @@ To log in, send a `POST` request to `/login` with the following body:
 {
   "message": "Logged in successfully"
 }
-![alt text](image-1.png)
 ```
+![alt text](image-1.png)
 ---
 
 ## Conclusion
